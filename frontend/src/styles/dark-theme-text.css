@@ -1,0 +1,107 @@
+/* Dark mode — teks terang & terbaca */
+
+html.theme-dark :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark [class*='text-gray-9'],
+html.theme-dark [class*='text-gray-8'],
+html.theme-dark [class*='text-gray-7'],
+html.theme-dark [class*='text-gray-6'],
+html.theme-dark [class*='text-slate-9'],
+html.theme-dark [class*='text-slate-8'],
+html.theme-dark [class*='text-slate-7'],
+html.theme-dark [class*='text-slate-6'],
+html.theme-dark .text-black {
+  color: var(--dm-text-secondary) !important;
+}
+
+html.theme-dark [class*='text-gray-5'],
+html.theme-dark [class*='text-gray-4'],
+html.theme-dark [class*='text-slate-5'],
+html.theme-dark [class*='text-slate-4'] {
+  color: var(--dm-text-muted) !important;
+}
+
+html.theme-dark [class*='text-[#'] {
+  color: var(--dm-text-secondary) !important;
+}
+
+html.theme-dark [class*='text-[#1FB'],
+html.theme-dark [class*='text-[#12A'] {
+  color: var(--dm-accent) !important;
+}
+
+html.theme-dark [class*='text-[#2196'],
+html.theme-dark [class*='text-[#1e8'],
+html.theme-dark [class*='text-[#1890'] {
+  color: var(--dm-accent) !important;
+}
+
+html.theme-dark [class*='text-[#222'],
+html.theme-dark [class*='text-[#212'],
+html.theme-dark [class*='text-[#1F2937'],
+html.theme-dark [class*='text-[#374151'],
+html.theme-dark [class*='text-[#334155'] {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark [class*='text-[#6B7280'],
+html.theme-dark [class*='text-[#555'],
+html.theme-dark [class*='text-[#475569'] {
+  color: var(--dm-text-muted) !important;
+}
+
+html.theme-dark .text-white,
+html.theme-dark [class*='text-white'] {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark .quick-access-active,
+html.theme-dark .quick-access-active * {
+  color: var(--dm-text-on-accent) !important;
+}
+
+html.theme-dark p,
+html.theme-dark li,
+html.theme-dark label,
+html.theme-dark td,
+html.theme-dark th {
+  color: var(--dm-text-secondary);
+}
+
+html.theme-dark a {
+  color: var(--dm-accent);
+}
+
+html.theme-dark .figma-sambutan-title,
+html.theme-dark .figma-section-title,
+html.theme-dark .figma-agenda-title,
+html.theme-dark .info-card h3 {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark .figma-sambutan-text,
+html.theme-dark .figma-sambutan-text p,
+html.theme-dark .info-card p {
+  color: var(--dm-text-muted) !important;
+}
+
+html.theme-dark .nav-mega-menu__sidebar h3,
+html.theme-dark .nav-mega-menu__link span {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark .nav-mega-menu__sidebar p {
+  color: var(--dm-text-muted) !important;
+}
+
+html.theme-dark input,
+html.theme-dark textarea,
+html.theme-dark select {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark input::placeholder {
+  color: var(--dm-text-muted) !important;
+}

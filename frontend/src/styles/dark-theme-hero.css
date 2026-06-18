@@ -1,0 +1,72 @@
+/* Dark mode — hero & carousel beranda */
+
+html.theme-dark .hero-section {
+  background-color: #0b0e14 !important;
+}
+
+html.theme-dark .hero-page-curve__path,
+html.theme-dark .hero-page-curve path {
+  fill: #0b0e14 !important;
+}
+
+html.theme-dark .hero-section__image {
+  filter: brightness(0.42) saturate(0.75) contrast(1.08);
+}
+
+html.theme-dark .hero-section__overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 14, 20, 0.82) 0%,
+    rgba(11, 14, 20, 0.5) 45%,
+    rgba(11, 14, 20, 0.88) 100%
+  ) !important;
+}
+
+html.theme-dark .hero-section__tint {
+  background: linear-gradient(135deg, rgba(20, 35, 60, 0.45), rgba(11, 14, 20, 0.35));
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+html.theme-dark .hero-section__headline h1,
+html.theme-dark .hero-section__headline p {
+  color: var(--dm-text) !important;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6);
+}
+
+html.theme-dark .hero-carousel__slide {
+  border-color: var(--dm-border) !important;
+}
+
+html.theme-dark .hero-carousel__slide.is-active {
+  box-shadow: var(--dm-shadow), 0 0 0 2px rgba(94, 184, 255, 0.35) !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+html.theme-dark .hero-carousel__slide:not(.is-active) {
+  opacity: 0.45 !important;
+  filter: blur(3px) brightness(0.65) !important;
+}
+
+html.theme-dark .hero-carousel__gradient {
+  background: linear-gradient(to top, rgba(11, 14, 20, 0.92), transparent) !important;
+}
+
+html.theme-dark .hero-carousel__controls > span {
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark .hero-carousel__progress {
+  background: var(--dm-bg-elevated) !important;
+}
+
+html.theme-dark .sambutan-section__card {
+  background: var(--dm-bg-card) !important;
+  border: 1px solid var(--dm-border);
+}
+
+html.theme-dark .sambutan-section__photo-frame {
+  background: var(--dm-bg-elevated) !important;
+  border-color: var(--dm-border-strong) !important;
+}

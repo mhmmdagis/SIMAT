@@ -1,0 +1,144 @@
+/* Dark mode — latar & komponen (#0B0E14) */
+
+html.theme-dark {
+  color-scheme: dark;
+  --dm-bg-base: #0b0e14;
+  --dm-bg-muted: #0f141f;
+  --dm-bg-elevated: #141b28;
+  --dm-bg-card: #182232;
+  --dm-bg-card-hover: #1f2b42;
+  --dm-bg-input: #0d121c;
+  --dm-bg-accent-soft: #1a2744;
+  --dm-border: rgba(72, 96, 130, 0.35);
+  --dm-border-strong: rgba(94, 130, 175, 0.45);
+  --dm-text: #e2e8f0;
+  --dm-text-secondary: #a8b8d0;
+  --dm-text-muted: #7b8ca8;
+  --dm-text-on-accent: #eef4fc;
+  --dm-accent: #5eb8ff;
+  --dm-accent-green: #4ade80;
+  --dm-shadow: 0 14px 40px rgba(0, 0, 0, 0.55);
+  --dm-shadow-sm: 0 6px 24px rgba(0, 0, 0, 0.4);
+}
+
+html.theme-dark,
+html.theme-dark body {
+  background-color: var(--dm-bg-base) !important;
+  color: var(--dm-text);
+}
+
+html.theme-dark .app-page-shell {
+  background-color: var(--dm-bg-base) !important;
+}
+
+html.theme-dark .site-navbar.is-scrolled {
+  background: rgba(11, 14, 20, 0.94) !important;
+  backdrop-filter: blur(14px);
+  border-bottom-color: var(--dm-border) !important;
+  box-shadow: var(--dm-shadow-sm);
+}
+
+html.theme-dark .site-navbar__search-form {
+  background: var(--dm-bg-card) !important;
+  border: 1px solid var(--dm-border) !important;
+}
+
+html.theme-dark .site-navbar__search-form input {
+  background: var(--dm-bg-input);
+  border-color: var(--dm-border);
+  color: var(--dm-text);
+}
+
+html.theme-dark .nav-mega-menu {
+  background: var(--dm-bg-card) !important;
+  border: 1px solid var(--dm-border) !important;
+  border-radius: 1rem;
+  box-shadow: var(--dm-shadow) !important;
+}
+
+html.theme-dark .nav-mega-menu__sidebar {
+  background: linear-gradient(155deg, #1a2d4d 0%, #121a2a 50%, var(--dm-bg-base) 100%) !important;
+}
+
+html.theme-dark .nav-mega-menu__body {
+  background: var(--dm-bg-card) !important;
+}
+
+html.theme-dark .quick-access-bar {
+  background: var(--dm-bg-card) !important;
+  border: 1px solid var(--dm-border);
+  box-shadow: var(--dm-shadow) !important;
+}
+
+html.theme-dark .bg-white,
+html.theme-dark [class*='bg-white'],
+html.theme-dark .bg-gray-50,
+html.theme-dark .bg-slate-50,
+html.theme-dark .bg-\[\#F5F5F5\] {
+  background-color: var(--dm-bg-base) !important;
+}
+
+html.theme-dark .bg-white.rounded-2xl,
+html.theme-dark .bg-white.rounded-3xl,
+html.theme-dark .bg-white.rounded-\[32px\],
+html.theme-dark .card {
+  background-color: var(--dm-bg-card) !important;
+  border-color: var(--dm-border) !important;
+}
+
+html.theme-dark .border-gray-100,
+html.theme-dark .border-gray-200,
+html.theme-dark [class*='border-white'] {
+  border-color: var(--dm-border) !important;
+}
+
+html.theme-dark input,
+html.theme-dark textarea,
+html.theme-dark select {
+  background-color: var(--dm-bg-input) !important;
+  border-color: var(--dm-border) !important;
+  color: var(--dm-text) !important;
+}
+
+html.theme-dark .hero-section {
+  background-color: var(--dm-bg-base) !important;
+}
+
+html.theme-dark .hero-page-curve path,
+html.theme-dark .hero-page-curve__path,
+html.theme-dark .hero-page-curve svg path,
+html.theme-dark .hero-page-curve__svg path {
+  fill: #0b0e14 !important;
+}
+
+/* Area di bawah kurva (quick access) — hindari putih menyelinap */
+html.theme-dark .hero-section .quick-access-bar,
+html.theme-dark .hero-section [class*='bg-white'] {
+  background-color: var(--dm-bg-card) !important;
+}
+
+html.theme-dark .figma-sambutan-wrap,
+html.theme-dark .figma-seputar-wrap,
+html.theme-dark .figma-berita-agenda-wrap,
+html.theme-dark .figma-artikel-wrap,
+html.theme-dark .figma-link-sosmed-wrap {
+  background: var(--dm-bg-base) !important;
+}
+
+html.theme-dark .figma-sambutan-card,
+html.theme-dark .figma-seputar-body,
+html.theme-dark .figma-agenda-sidebar,
+html.theme-dark .figma-berita-item,
+html.theme-dark .info-cards-container {
+  background: var(--dm-bg-card) !important;
+  border-color: var(--dm-border) !important;
+}
+
+html.theme-dark footer.bg-\[\#2196F3\] {
+  background: linear-gradient(180deg, #123a6b 0%, #0b0e14 100%) !important;
+}
+
+html.theme-dark footer .bg-white,
+html.theme-dark footer [class*='bg-white'] {
+  background: var(--dm-bg-card) !important;
+}
